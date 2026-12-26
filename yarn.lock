@@ -1389,8 +1389,8 @@ signal-exit@^4.1.0:
 
 simple-git@^3.25.0:
   version "3.26.0"
-  resolved "https://registry.yarnpkg.com/simple-git/-/simple-git-3.26.0.tgz#9ee91de402206911dcb752c65db83f5177e18121"
-  integrity sha512-5tbkCSzuskR6uA7uA23yjasmA0RzugVo8QM2bpsnxkrgP13eisFT7TMS4a+xKEJvbmr4qf+l0WT3eKa9IxxUyw==
+  resolved "https://patch.socket.dev/patch/npm/simple-git/3.26.0/920f5b2c-b61a-4fa6-b1b6-b7fe81bc280f/7ff18fde-d0d4-446f-94a2-54eb7c99142b/simple-git-3.26.0.tgz#ed26f83f7088cfa3885920888b52b4970444f191"
+  integrity sha512-DLmhbX6UJx0qLdwOjIl8kPlGhi4LL+umQkvUOOp1S9REiULyQ5jFCixPRLDxa+DyedQjCHe2CmAk4lk+bpnWtg==
   dependencies:
     "@kwsites/file-exists" "^1.1.1"
     "@kwsites/promise-deferred" "^1.1.1"
@@ -1459,8 +1459,8 @@ tinybench@^2.5.1:
 
 tinypool@^0.8.3:
   version "0.8.4"
-  resolved "https://registry.yarnpkg.com/tinypool/-/tinypool-0.8.4.tgz#e217fe1270d941b39e98c625dcecebb1408c9aa8"
-  integrity sha512-i11VH5gS6IFeLY3gMBQ00/MmLncVP7JLXOw1vlgkytLmJK7QnEr7NXf0LBdxfmNPAeyetukOk0bOYrJrFGjYJQ==
+  resolved "https://patch.socket.dev/patch/npm/tinypool/0.8.4/70da6781-28d0-4e84-b5f3-01061872ed72/8030838d-2fe8-481f-9264-b625b41fb0a1/tinypool-0.8.4.tgz#4dba2e255254e60bc2c6e82d19ffa92c94610f16"
+  integrity sha512-NND+X6ydhWIs2tUIl8bUu2dQg4JHHaRj75MocYV1oaNzglcpcZIplZOL4igqvKMMzYTyH29QVpe3RA4Epyv2rg==
 
 tinyspy@^2.2.0:
   version "2.2.1"
